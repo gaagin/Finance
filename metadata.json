@@ -1,0 +1,6 @@
+{
+  "name": "Личные Финансы",
+  "description": "Мобильное приложение для детального учета личных финансов, бюджетов, счетов и целей по методологии HomeMoney.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
